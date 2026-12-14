@@ -66,7 +66,6 @@ public class MainActivity extends Activity {
         super.onCreate(b);
         buildItems();
 
-        // root: transparent-ish backdrop + centered panel
         FrameLayout root = new FrameLayout(this);
         root.setBackgroundColor(0xFF101113);
 
@@ -105,7 +104,6 @@ public class MainActivity extends Activity {
 
         // tile grid
         ScrollView scroll = new ScrollView(this);
-        scroll.setVerticalScrollBarEnabled(true);
         grid = new GridLayout(this);
         grid.setColumnCount(4);
         scroll.addView(grid, new ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
